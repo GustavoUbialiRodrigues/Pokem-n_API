@@ -1,0 +1,42 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+}
+.container{
+    text-align: center;
+    margin-top: 50px;
+    width: 40vh;
+}
+.busca{
+    margin-bottom: 20px;
+}
+input{
+    padding: 8px;
+    border-radius: 7px;
+    border: 1px solid #ccc;
+}
+button{
+    padding: 8px;
+    cursor: pointer;
+    background: #ef5350;
+    color: white;
+    border-radius: 7px;
+}
+.card{
+    background: darkblue;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0, 1);
+    display: none;
+    border: #ef5350 solid 4px;
+}
+.card img {
+    width: 30vh;
+}
+.tipo{
+    font-weight: bold;
+    color: yellow;
+    text-transform: uppercase;
+}

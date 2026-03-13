@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>PokeSearch</h1>
+        <div class="busca">
+            <input type="text" id="pokeinput" placeholder="Digite um nome de um Pokémon">
+            <button onclick="buscarPokemon()">buscar</button>
+            <button onclick="trocarVersao()" id="btnTrocar" style="display: none;">Ver shine</button>  
+        </div>
+
+        <div id="cardPoke" class="card">
+            <p>pesquise um Pokémon para ver os detalhes!</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
